@@ -1,7 +1,9 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## 0.3.0
+### CHANGED
+- The Google provider constraint allows the 8 major, `>= 6.8, < 9` (was `< 8`); validated on 6.8.0 and 8.12.0. A caller on 7.x plans the same resources with the same values.
 ### ADDED
 - Tests (`tests/`, `terraform test`) that plan and apply the module against mocked providers; CI runs them on the lowest and newest supported Google provider.
 - CI also runs weekly, and lints with TFLint's Google ruleset.
