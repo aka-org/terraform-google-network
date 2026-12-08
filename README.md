@@ -20,7 +20,7 @@ This module provisions a Google Cloud VPC network, subnets (with secondary range
 ## Requirements
 
 - **Terraform**: >= 1.11.4
-- **Provider**: hashicorp/google >= 6.8, < 8 (checked on 6.8.0 and the latest 7.x)
+- **Provider**: hashicorp/google >= 6.8, < 9 (checked on 6.8.0 and the latest 8.x)
 - **Prerequisites**:
   - A GCP project must already exist.
   - Required APIs must be enabled (Compute Engine API at minimum).
